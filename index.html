@@ -1223,4 +1223,30 @@ input:not([type]):focus{outline:2px solid var(--focus);outline-offset:1px}
   html.dark input[type=checkbox]:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1' y='1' width='20' height='20' rx='5' fill='%23C9A75F'/%3E%3Cpath d='M6 11.5l3.2 3.2L16 8' fill='none' stroke='%230B111A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
   html.dark input[type=radio]:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='10' fill='%23131C28' stroke='%23C9A75F' stroke-width='1.6'/%3E%3Ccircle cx='11' cy='11' r='5.5' fill='%23C9A75F'/%3E%3C/svg%3E")}
 }
-</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.14c18b9948.js"></script></body></html>
+
+/* ── RC3.1 최종 사용성 보완 ── */
+/* PC 인사이트 본문 가독성 */
+@media (min-width:861px){
+  .ph6 p{font-size:16px;line-height:1.65}
+  .read6{font-size:16px;line-height:1.8}
+  .lede7 p{font-size:16px;line-height:1.75}
+  .fig6 > .q{font-size:13.5px;color:var(--sub)}
+  .note6,.lim6{font-size:14px}
+  .kv6 .k{font-size:14px}
+  .src6{font-size:13px}
+}
+/* Black: 보조 설명·차트 축 명도 대비 */
+html.dark{--sub:#BFC7D1;--mute:#AAB3BF;--grid6:#223044}
+html.dark .fig6 > .q,html.dark .note6{color:var(--sub)}
+html.dark svg text[fill="var(--mute)"]{fill:#AAB3BF}
+/* 모바일 상단: 공간이 있으면 WEALTH OS 표시(가족 보기 선택칸이 없을 때, 또는 420px 이상) */
+@media (max-width:860px){
+  .tb5 .brand5 .kj7{display:none}
+  .tb5.solo7 .brand5 .t{display:inline;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+  .tb5.solo7 .brand5 .t b{font-weight:700}
+}
+@media (min-width:420px) and (max-width:860px){ .tb5 .brand5 .t{display:inline;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase} }
+@media (max-width:340px){ .tb5.solo7 .brand5 .t{display:none} }
+/* 차트 이벤트(매수·지원금) 요약 문구 */
+.tc-ev7{color:var(--gold);font-weight:600}
+</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.3e7ff3de01.js"></script></body></html>

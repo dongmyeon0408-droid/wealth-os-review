@@ -1365,4 +1365,27 @@ html.dark svg text[fill="var(--mute)"]{fill:#AAB3BF}
   .tpl5.many8 .tr5.mx5,.tpl5.many8 .mxh5{grid-template-columns:30px minmax(0,1fr) 132px 30px!important}
   .tpl5.many8 .tr5.mx5 .mxs{display:none}
 }
-</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.fc8fdd3443.js"></script></body></html>
+/* v0.6.2 등록 화면 주기 합계 */
+.cyc9{margin:14px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.cyc9k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cyc9k>div{background:var(--card2,var(--bg));border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.cyc9k em{font-style:normal;font-size:12.5px;color:var(--sub);font-weight:600}.cyc9k b{font-size:17px;color:var(--ink);overflow-wrap:anywhere}.cyc9k small{font-size:11.5px;color:var(--mute,var(--sub))}
+.cyc9p{margin:8px 2px 4px}
+.cyc9d summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--ink);padding:8px 2px;min-height:40px;display:flex;align-items:center}
+.cyc9m{list-style:none;margin:4px 0;padding:0;display:flex;flex-direction:column;gap:3px}
+.cyc9m li{display:grid;grid-template-columns:56px minmax(0,1fr) 116px minmax(0,140px);gap:10px;align-items:center;font-size:13px;padding:3px 2px}
+.cyc9m li.x{background:var(--gold-soft);border-radius:8px}
+.cyc9m .mo{font-weight:600;color:var(--ink);white-space:nowrap}.cyc9m .mo small{margin-left:4px;color:var(--sub);font-weight:400;font-size:11px}
+.cyc9m .bar{display:flex;height:10px;background:var(--card2,var(--bg));border-radius:6px;overflow:hidden}
+.cyc9m .bar i,.cyc9d .lg{display:inline-block;height:10px}.cyc9m .bar i.r,.cyc9d .lg.r{background:var(--pri)}.cyc9m .bar i.e,.cyc9d .lg.e{background:var(--gold)}
+.cyc9d .lg{width:12px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px}
+.cyc9m b{text-align:right;color:var(--ink)}.cyc9m .nm{color:var(--gold);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:860px){ .cyc9k{grid-template-columns:1fr 1fr} .cyc9m li{grid-template-columns:62px minmax(0,1fr) 98px} .cyc9m .nm{grid-column:2 / 4;margin-top:-4px} .cyc9m .nm:empty{display:none} }
+/* v0.6.2 모바일 320: 자산 항목명이 지나치게 잘리지 않게(두 줄 허용) */
+@media (max-width:360px){
+  .tpl5 .tr5:not(.mx5):not(.sub){grid-template-columns:24px minmax(0,1fr) 116px 24px;gap:6px;padding:8px 4px}
+  .tpl5 .tr5:not(.mx5):not(.sub) .ai5{width:116px}
+  .tpl5 .tr5 .nm5 b{white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all;overflow-wrap:normal;line-height:1.25;font-size:14px}
+  .tr5.mx5 .ai5{width:112px} .tpl5 .tr5.mx5,.tpl5 .mxh5{grid-template-columns:24px minmax(0,1fr) 112px 24px!important}
+}
+</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.fa1dd3c88b.js"></script></body></html>

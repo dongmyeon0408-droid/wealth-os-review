@@ -1535,4 +1535,59 @@ html.dark svg text[fill="var(--mute)"]{fill:#AAB3BF}
 .nx7 li.done b{color:var(--pos)}.nx7 li.done b::before{content:'✓ ';}
 .liq7 summary{cursor:pointer;font-size:13.5px;font-weight:600}
 @media (max-width:760px){.nx7 li b{min-width:0;flex:1 1 100%}.pay7f{align-items:flex-start}}
-</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.6c963e713a.js"></script></body></html>
+/* v0.6.5 최종: 담보 자산 선택은 대출 행 아래 고정 줄(떠 있는 '지급월' 창 모양을 쓰지 않음 — 다음 행·'하나 더' 버튼을 가리지 않음) */
+.trm5.full.coll7{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.trm5.full.coll7::before{content:none;display:none}
+/* ============ v0.7 부의 로드맵 (White/Black 디자인 유지, 기존 토큰만 사용) ============ */
+.pg-road{--acc:var(--gold)}
+.tag6.resp7{background:color-mix(in srgb,var(--c3) 13%,transparent);color:var(--c3)}
+.road7 .lead6x{margin:6px 0 4px}
+.road7 h1.lead6x{font-size:clamp(24px,3.4vw,34px)}
+.stg7{list-style:none;margin:22px 0 10px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:s}
+.stg7 li{position:relative;border:1px solid var(--line);border-radius:14px;padding:12px 12px 10px;background:var(--card);display:flex;flex-direction:column;gap:4px;min-width:0}
+.stg7 li:not(:last-child)::after{content:'';position:absolute;right:-9px;top:24px;width:8px;height:2px;background:var(--line2)}
+.stg7 .n{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.08em}
+.stg7 b{font-size:15px;letter-spacing:-.015em}
+.stg7 small{font-size:12.5px;color:var(--sub);line-height:1.4}
+.stg7 .sl{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.stg7 .sl .chip6{min-height:32px;font-size:12px;padding:3px 9px}
+.sg7{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sc7{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px;cursor:pointer;color:var(--ink);min-height:120px;font:inherit}
+.sc7:hover,.sc7:focus-visible{border-color:var(--gold)}
+.sc7 b{font-size:17px;letter-spacing:-.02em}.sc7 .q{font-size:13px;color:var(--sub);line-height:1.45}
+.me7 h3{margin:0 0 4px}.me7 .q{font-size:13px;color:var(--mute);margin-bottom:12px}
+.t7{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px;font-variant-numeric:tabular-nums}
+.t7 th,.t7 td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.t7 thead th{font-size:12px;color:var(--mute);font-weight:650}
+.t7 tbody th,.t7 thead th:first-child{text-align:left;font-weight:620}
+.t7 td.na,.na{color:var(--mute)}
+.t7 .neg{color:var(--neg)}.t7 .pos{color:var(--pos)}
+.tools7{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.calc7 h4{margin:0;font-size:16px}.calc7 .q{font-size:12.5px;color:var(--mute);margin:2px 0 10px}
+.calc7.wide7{grid-column:1/-1}
+.ins7{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 10px;margin-bottom:10px}
+.in7{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--sub);position:relative}
+.in7 input{font:inherit;font-size:15px;padding:8px 44px 8px 10px;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px;font-variant-numeric:tabular-nums;width:100%;box-sizing:border-box}
+.in7 em{position:absolute;right:10px;bottom:12px;font-style:normal;font-size:12px;color:var(--mute)}
+.res7{font-size:14px;font-weight:620;margin:8px 0;line-height:1.55}
+.facts7,.act7,.risk7{margin:6px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:10px;line-height:1.6}
+.act7{list-style:decimal;padding-left:20px}.risk7{list-style:disc;padding-left:20px;color:var(--sub)}
+.n7{font-size:12px;color:var(--gold);font-weight:800;margin-right:6px;letter-spacing:.06em}
+.ours7{border-left:3px solid var(--gold)}
+.crumb7{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.row7{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.pn7{justify-content:space-between}
+.les7 h3{margin:0 0 10px}.les7g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.les7g b{font-size:13px;color:var(--gold);letter-spacing:.02em}.les7g p{margin:6px 0 0;line-height:1.55;font-size:14px}
+.les7g .chip6{margin:0 6px 6px 0}
+@media (max-width:1100px){.les7g{grid-template-columns:repeat(2,minmax(0,1fr))}.stg7{grid-template-columns:repeat(3,minmax(0,1fr))}.stg7 li:nth-child(3)::after{display:none}.sg7{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .stg7,.sg7{grid-template-columns:repeat(2,minmax(0,1fr))}.stg7 li::after{display:none!important}
+  .sc7{min-height:0;padding:12px}.sc7 b{font-size:15px}
+  .tools7,.les7g{grid-template-columns:1fr}
+  .me7 .kv6{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.me7 .kv6 .v{text-align:right}
+  .t7{display:block;overflow-x:auto}
+  .ins7{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.pg-road .fig6>h3,.pg-road .me7>h3{display:block;text-align:left}
+.res7.bad7{color:var(--neg);margin-top:4px}
+</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.e81f07ab9b.js"></script></body></html>

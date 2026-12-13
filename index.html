@@ -1313,17 +1313,28 @@ html.dark svg text[fill="var(--mute)"]{fill:#AAB3BF}
 .gq8{border-top:1px solid var(--line)}.gq8:first-child{border-top:0}
 .gq8>button{display:flex;gap:10px;align-items:center;width:100%;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;text-align:left;padding:13px 6px;cursor:pointer;min-height:48px}
 .gq8>button b{color:var(--gold,#A8843E)}.gq8>button span{flex:1}.gq8>button i{font-style:normal;color:var(--sub);font-size:18px}
-.gq8 .a{padding:0 6px 12px 28px;font-size:14px;line-height:1.7;color:var(--ink)}.gq8 .a p{margin:0}
+.gq8 .a{display:none;padding:0 6px 12px 28px;font-size:14px;line-height:1.7;color:var(--ink)}.gq8.open .a{display:block}.gq8 .a p{margin:0}
 @media (max-width:860px){
   .ghero8{padding:18px 16px}.ghero8 h1{font-size:20px}
   .groutine8{grid-template-columns:1fr}
   .gbody8{grid-template-columns:1fr}.gtoc8{display:none}
   .gsb8{padding:2px 14px 14px}.gsh8{padding:14px 12px}
 }
+@page{size:A4;margin:12mm 10mm}
 @media print{
+  html,body{width:auto}
   .tb5,.nav5,.tabbar5,.smpbar7,.gbar8,.gtoc8,.gshort8,.glinks8,.banner,.toasts{display:none!important}
   .app5{display:block!important}.main5{padding:0!important;margin:0!important}
-  .gbody8{display:block}.gsec8,.ghero8{box-shadow:none;break-inside:avoid-page}.gsh8 i,.gq8>button i{display:none}
+  /* v0.7.1 인쇄: 긴 절은 페이지를 넘겨 이어 쓰고(빈 페이지 방지), 표·질문답·캡처 같은 작은 덩어리만 쪼개지지 않게 한다 */
+  .gbody8{display:block}.gsec8,.ghero8{box-shadow:none;break-inside:auto;break-before:auto;break-after:auto}
+  .gsh8 i,.gq8>button i{display:none}
+  .gtw8,.gq8,.gshot8,figure,.gnote8{break-inside:avoid}
+  /* v0.7.1 인쇄: 표 오른쪽 잘림 방지 — 가로 스크롤 대신 줄바꿈으로 전체 폭 안에 맞춘다 */
+  .gtw8{overflow:visible!important}
+  .gtab8{min-width:0!important;width:100%!important;table-layout:fixed;font-size:11.5px}
+  .gtab8 th,.gtab8 td{white-space:normal!important;padding:6px 7px;word-break:break-word;overflow-wrap:anywhere;vertical-align:top}
+  /* v0.7.1 인쇄: 자주 묻는 질문은 답까지 모두 펼쳐 보인다 */
+  .gq8 .a{display:block!important}.gq8>button{padding:9px 6px;min-height:0}
   .gshot8{max-width:420px}.gshot8.m{max-width:200px}
 }
 /* v0.6.1 샘플 화면 '내 자산관리 시작' 강조(신규 사용자만 — 내 기록이 있으면 기존 작은 버튼) */
@@ -1593,6 +1604,7 @@ html.dark svg text[fill="var(--mute)"]{fill:#AAB3BF}
 .lim7{display:flex;flex-direction:column;gap:4px;margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--sub)}.lim7 b{color:var(--ink);font-weight:650;margin-right:4px}.lim7 .lnk5{align-self:flex-start;font-size:13px}
 .t7 tr.bad7 th,.t7 tr.bad7 td{color:var(--neg)}
 .tw7{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}.tw7 .t7{min-width:100%}.tw7 .t7 td,.tw7 .t7 th{white-space:nowrap}
+.hh7{--gold-navy:#E7CB92}  /* 네이비 배경 위 금색: 흰 테마의 본문 금색(#86692F)은 네이비에서 대비 2.7:1 로 부족해 밝은 금색을 쓴다(약 8.6:1) */
 /* v0.7.1 우리 집 미래 자산 · 데이터 보호 카드 · 업데이트 */
 .hh7{border:1.5px solid var(--gold);padding:22px 24px}.hh7 h2{margin:0;font-size:22px}.hh7 h3{font-size:16px;margin:22px 0 8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .hh7h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}.tag7{font-size:12px;color:var(--sub);background:var(--soft,rgba(0,0,0,.04));padding:4px 10px;border-radius:999px}
@@ -1604,7 +1616,7 @@ html.dark svg text[fill="var(--mute)"]{fill:#AAB3BF}
 .chips7{display:flex;gap:6px;flex-wrap:wrap}.chip7{min-height:38px;min-width:52px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;cursor:pointer}.chip7.on{background:var(--navy,#1d2a44);color:#fff;border-color:var(--navy,#1d2a44)}
 .dark .chip7.on{background:var(--gold);color:#111;border-color:var(--gold)}
 .hhres7{display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 10px;align-items:stretch}.hhres7>div{padding:12px 14px;border-radius:12px;background:var(--soft,rgba(0,0,0,.03))}.hhres7 em{display:block;font-style:normal;font-size:12px;color:var(--sub)}.hhres7 b{font-size:17px}
-.hhres7 .big7{background:var(--navy,#1d2a44);color:#fff}.hhres7 .big7 em,.hhres7 .big7 small{color:rgba(255,255,255,.78)}.hhres7 .big7 b{font-size:34px;color:var(--gold);display:block;line-height:1.2;margin:2px 0}.hhres7 .big7 small{font-size:13px}
+.hhres7 .big7{background:var(--navy,#1d2a44);color:#fff}.hhres7 .big7 em,.hhres7 .big7 small{color:rgba(255,255,255,.78)}.hhres7 .big7 b{font-size:34px;color:var(--gold-navy);display:block;line-height:1.2;margin:2px 0}.hhres7 .big7 small{font-size:13px}
 .hhtg7{font-size:12px;font-weight:400;display:inline-flex;gap:10px;color:var(--sub)}.hhtg7 label{display:inline-flex;gap:4px;align-items:center}
 .hh2c7{display:grid;grid-template-columns:1fr 1fr;gap:20px}.dn7{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.dn7>div{text-align:center}.dn7 small{color:var(--sub)}
 .cz7{display:flex;flex-direction:column;gap:6px;margin-bottom:6px}.czr7{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:8px;align-items:center;font-size:13px}.czr7 i{display:block;height:12px;border-radius:6px;background:var(--pos)}.czr7 i.n{background:var(--neg)}.czr7 b{font-variant-numeric:tabular-nums;min-width:86px;text-align:right}.czr7.tot{border-top:1px solid var(--line);padding-top:6px;font-weight:650}
@@ -1627,4 +1639,20 @@ ul.hhlim7{padding-left:18px;margin-top:14px}.hhlim7 li{margin:2px 0}
 .rst7{font-size:13px}.pv7 ul{margin:6px 0 8px;padding-left:18px;line-height:1.6}.hl7{outline:2px solid var(--gold);outline-offset:2px}
 @media (max-width:760px){.bkg7{grid-template-columns:1fr}.cmp7{font-size:12px}.cmp7 th,.cmp7 td{padding:4px 5px}}
 .bkin7{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:var(--sub)}
-</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.de9de04808.js"></script></body></html>
+.est7{font-style:normal;font-weight:600;font-size:10px;letter-spacing:.02em;padding:2px 6px;border-radius:99px;background:rgba(255,255,255,.18);color:#F0DCB4;margin-left:6px;vertical-align:middle}
+.shv7{margin:8px 0 0;padding:7px 9px;border-radius:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,214,140,.45);color:#ffe6b8;font-size:12px;line-height:1.5}
+.shv7 b{color:#fff}
+.safe7{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:10px 12px;border:1px solid var(--gold-line,var(--line));border-radius:10px;background:var(--gold-soft)}
+.safe7 p{margin:3px 0 0;font-size:12px;line-height:1.5;color:var(--sub)}
+.safe7 button{white-space:nowrap}
+.grp7{border:1px solid var(--line);border-radius:12px;padding:12px 14px 10px;margin:0;display:grid;gap:12px;background:var(--card-soft,transparent)}
+.grp7>legend{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--sub);padding:0 6px}
+.hhin7{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.dsc7{color:var(--sub);line-height:1.5;font-size:11.5px}
+.rp7{border:1px dashed var(--gold-line,var(--line));border-radius:10px;padding:8px 10px;background:var(--gold-soft)}
+.rp7 em{font-style:normal;font-weight:700;font-size:11.5px;color:var(--sub)}
+.rp7 ul{margin:5px 0 0;padding-left:16px;display:grid;gap:2px;font-size:12px;line-height:1.5}
+.rp7 b{font-variant-numeric:tabular-nums}
+@media (max-width:900px){.hhin7{grid-template-columns:1fr}}
+.hhg7 .sp7{grid-column:1/-1;margin:0 0 2px}
+</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.69cef323b3.js"></script></body></html>

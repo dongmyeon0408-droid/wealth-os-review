@@ -1,9 +1,9 @@
-// 겨울잠 Wealth OS 서비스워커 v0.7.1
+// 겨울잠 Wealth OS 서비스워커 v0.7.2
 // 앱 파일만 캐시한다(사용자 금융데이터는 IndexedDB에만 있고 여기서 다루지 않음).
 // 캐시 이름에 '앱 이름 + 배포 경로'를 넣어, 같은 도메인의 다른 앱(다른 경로) 캐시를 건드리지 않는다. 외부 출처 요청은 가로채지 않는다.
 // v0.7.1: 새 버전을 받으면 기다리지 않고 바로 적용 준비(skipWaiting) → 다음 새로고침부터 새 버전.
 //   이전 버전 캐시는 적용 즉시 모두 정리한다(철회된 리서치 묶음 등이 남지 않도록 — 배포 게이트 요건).
-const SCOPE = self.registration.scope; const CACHE = 'kjwos:' + SCOPE + ':0.7.1-69cef323b3'; const FILES = ["./","index.html","app.69cef323b3.js","research.5d7af5f881.js","manifest.webmanifest","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png"];
+const SCOPE = self.registration.scope; const CACHE = 'kjwos:' + SCOPE + ':0.7.2-4a8dee8a13'; const FILES = ["./","index.html","app.4a8dee8a13.js","research.5d7af5f881.js","manifest.webmanifest","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png"];
 const MINE = k => k.startsWith('kjwos:' + SCOPE + ':');
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => (MINE(k) && k !== CACHE) || k.startsWith('wos-0.4')).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

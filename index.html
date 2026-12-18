@@ -1664,4 +1664,59 @@ ul.hhlim7{padding-left:18px;margin-top:14px}.hhlim7 li{margin:2px 0}
 .fcl7 tfoot th,.fcl7 tfoot td{border-top:2px solid var(--line);font-weight:600}
 .fcl7 caption{text-align:left;padding-bottom:.3rem;color:var(--mute)}
 .warn7{color:var(--warn)}
-</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.19a3777dcf.js"></script></body></html>
+
+/* v0.7.3 단계별 월간 결산 — 최초 등록과 같은 단계형 양식 */
+.ms7 .steps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.ms-body7{min-height:320px}
+.ms-body7 h2{margin:.2rem 0 .3rem}
+.ms-body7 .lead{color:var(--mute);margin:0 0 1rem}
+.ms-tool7{margin:.6rem 0}
+.ms-grp7{border:1px solid var(--line);border-radius:10px;margin:.7rem 0;overflow:hidden}
+.ms-h7{display:flex;align-items:center;gap:.5rem;width:100%;padding:.6rem .8rem;background:var(--soft,rgba(0,0,0,.03));border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.ms-h7.static7{cursor:default}
+.ms-h7 .caret7{color:var(--mute)}
+.ms-rows7{padding:.2rem .5rem .5rem}
+.mrow7{display:grid;grid-template-columns:minmax(0,2.2fr) 110px 170px 140px minmax(170px,auto);gap:.5rem;align-items:center;padding:.45rem .3rem;border-bottom:1px solid var(--line)}
+.mrow7:last-child{border-bottom:0}
+.mrow7.hd7{font-size:.82rem;color:var(--mute);border-bottom:2px solid var(--line);padding-bottom:.3rem}
+.mrow7 .nm7 .meta{font-size:.78rem;color:var(--mute);margin-top:2px}
+.mrow7 .pv7{text-align:right;color:var(--mute)}
+.mrow7 .in7{text-align:right}
+.mrow7 .dl7{text-align:right;font-size:.86rem}
+.mrow7 .st7{display:flex;gap:.3rem;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.mrow7 .pay7{grid-column:1/-1;display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;padding:.3rem 0 .1rem;font-size:.86rem;color:var(--mute)}
+.ms-sum7{margin-top:1rem}
+.ms-two7{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;align-items:start}
+/* 2단 안에서는 한 줄 격자가 좁아 글자가 세로로 깨지므로 모바일과 같은 쌓기 배치를 쓴다 */
+.ms-two7 .mrow7{grid-template-columns:minmax(0,1fr) 150px;grid-template-areas:'nm nm' 'pv in' 'dl st';gap:.25rem .5rem}
+.ms-two7 .mrow7 .nm7{grid-area:nm}
+.ms-two7 .mrow7 .pv7{grid-area:pv;text-align:left}
+.ms-two7 .mrow7 .pv7::before{content:'지난달 ';font-size:.78rem}
+.ms-two7 .mrow7 .in7{grid-area:in}
+.ms-two7 .mrow7 .dl7{grid-area:dl;text-align:left}
+.ms-two7 .mrow7 .st7{grid-area:st}
+.ms-two7 .mrow7.hd7{display:none}
+.ms-price7{margin-bottom:.6rem}
+.ms-nav7{display:flex;gap:.5rem;align-items:center;margin-top:1.2rem}
+.ms-fin7{margin-top:1rem;gap:.6rem;flex-wrap:wrap}
+.mtab7{margin:.4rem 0 .8rem}
+.alloc7{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:.6rem .8rem}
+.alloc7 .al7{height:100%}
+.alleg7{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin:.4rem .8rem .8rem;padding:0;font-size:.88rem}
+.alleg7 li{display:flex;align-items:center;gap:.35rem}
+.styl7{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1rem 0 .4rem}
+.stylc7{display:flex;flex-direction:column;gap:.25rem;align-items:flex-start;text-align:left;padding:.7rem .85rem;border:1.5px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.stylc7.on{border-color:var(--gold);background:var(--soft,rgba(0,0,0,.03))}
+.stylc7 span{font-size:.82rem;color:var(--mute)}
+.styl7s{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.styl7s button{border:0;background:transparent;color:var(--mute);font:inherit;font-size:.84rem;padding:.25rem .6rem;cursor:pointer}
+.styl7s button.on{background:var(--gold-soft,rgba(0,0,0,.06));color:inherit;font-weight:650}
+@media(max-width:900px){
+  .ms-two7,.styl7{grid-template-columns:1fr}
+  .mrow7{grid-template-columns:minmax(0,1fr) 120px;grid-template-areas:'nm nm' 'pv in' 'dl st';gap:.3rem .5rem}
+  .mrow7 .nm7{grid-area:nm}.mrow7 .pv7{grid-area:pv;text-align:left}.mrow7 .in7{grid-area:in}
+  .mrow7 .dl7{grid-area:dl;text-align:left}.mrow7 .st7{grid-area:st}
+  .mrow7.hd7{display:none}
+  .mrow7 .pv7::before{content:'지난달 ';font-size:.78rem}
+}
+</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.8b670aee2e.js"></script></body></html>

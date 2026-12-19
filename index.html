@@ -1750,4 +1750,12 @@ ul.hhlim7{padding-left:18px;margin-top:14px}.hhlim7 li{margin:2px 0}
 .stt7 th[scope=row]{text-align:left;font-weight:600;padding:.4rem .2rem}
 .stt7 th .meta{font-size:.78rem;color:var(--mute);font-weight:400;margin-top:2px}
 .stt7 td{padding:.4rem .2rem}
-</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.9afd003827.js"></script></body></html>
+/* 좁은 화면에서는 두 칸을 위아래로 쌓아 금액이 잘리지 않게 한다(값은 그대로) */
+@media (max-width:700px){
+  .stt7,.stt7 tbody,.stt7 tr,.stt7 th[scope=row],.stt7 td{display:block;width:auto;text-align:left}
+  .stt7 tr{padding:.45rem 0;border-bottom:1px solid var(--line)}
+  .stt7 tr:last-child{border-bottom:0}
+  .stt7 th[scope=row]{padding:0 .2rem}
+  .stt7 td{padding:.25rem .2rem 0;font-weight:600}
+}
+</style></head><body><div id="root"></div><div id="tip"></div><noscript>자바스크립트를 켜야 사용할 수 있습니다.</noscript><script src="app.d6b253c77b.js"></script></body></html>
